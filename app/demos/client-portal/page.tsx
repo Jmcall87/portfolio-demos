@@ -218,7 +218,7 @@ export default async function ClientPortalPage({
 
           <div className="text-[11px] leading-relaxed text-faint sm:text-right">
             <p>
-              Account manager <span className="text-ink">Joshua Rivera</span>
+              Account manager <span className="text-ink">Joshua Mcallister</span>
             </p>
             <p className="mt-0.5">{client.contactEmail}</p>
             {isAdminSession && (

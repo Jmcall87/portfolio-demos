@@ -189,7 +189,7 @@ export function TriageInbox({
     if (busy || ids.length === 0) return;
     setBusy(true);
     try {
-      const result = await assignAction(ids, "Joshua Rivera");
+      const result = await assignAction(ids, "Joshua Mcallister");
       flash("ok", `Assigned ${result.updated} ticket${result.updated === 1 ? "" : "s"} to you.`);
       setSelectedIds([]);
       router.refresh();
@@ -650,7 +650,7 @@ export function TriageInbox({
                   {priorityPill(selected.priority)}
                   {selected.assignee && (
                     <span className="text-[9.5px] text-faint">
-                      {selected.assignee === "Joshua Rivera" ? "You" : selected.assignee}
+                      {selected.assignee === "Joshua Mcallister" ? "You" : selected.assignee}
                     </span>
                   )}
                 </div>
@@ -811,7 +811,7 @@ export function TriageInbox({
                   disabled={busy}
                   onClick={() => assignToMe([selected.id])}
                 >
-                  {selected.assignee === "Joshua Rivera" ? "Reassign to me" : "Assign to me"}
+                  {selected.assignee === "Joshua Mcallister" ? "Reassign to me" : "Assign to me"}
                 </button>
                 {selected.status === "resolved" ? (
                   <button

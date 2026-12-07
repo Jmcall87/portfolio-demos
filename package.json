@@ -1,8 +1,8 @@
 {
-  "name": "rivera-studio-portfolio",
+  "name": "portfolio-demos",
   "version": "0.1.0",
   "private": true,
-  "description": "Joshua Rivera — portfolio of working AI, backend and internal-tool demos.",
+  "description": "Joshua Mcallister — portfolio of working AI, backend and internal-tool demos.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

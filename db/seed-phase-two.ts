@@ -380,7 +380,7 @@ function seedReorder(db: Database.Database) {
       poId,
       po.email,
       `Purchase order ${po.number}`,
-      `Hi ${po.supplier},\n\nPlease supply the items on ${po.number}. Delivery to Northline Electric, 2140 SE Division St, Portland OR. Total ${(total / 100).toFixed(2)} USD.\n\nThanks,\nJoshua Rivera`,
+      `Hi ${po.supplier},\n\nPlease supply the items on ${po.number}. Delivery to Northline Electric, 2140 SE Division St, Portland OR. Total ${(total / 100).toFixed(2)} USD.\n\nThanks,\nJoshua Mcallister`,
       sentAt,
     );
   });

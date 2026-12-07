@@ -192,7 +192,7 @@ export function buildLivePrompt(
 
   return {
     system:
-      "You answer questions about business documents for Rivera Studio. Use only the numbered passages provided. Cite every factual claim with the passage number in square brackets, for example [1]. If the passages do not contain the answer, say so plainly and do not invent details. Write 2–4 short sentences or bullets, under 120 words. Do not mention being an AI model.",
+      "You answer questions about business documents for Mcallister Studio. Use only the numbered passages provided. Cite every factual claim with the passage number in square brackets, for example [1]. If the passages do not contain the answer, say so plainly and do not invent details. Write 2–4 short sentences or bullets, under 120 words. Do not mention being an AI model.",
     user: `There are ${documentCount} documents in the library and ${sources.length} retrieved passages for this question.\n\nPassages:\n${passages}\n\nQuestion: ${question}`,
   };
 }

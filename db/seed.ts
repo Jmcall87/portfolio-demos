@@ -230,8 +230,8 @@ export function seedDatabase(db: Database.Database): void {
 
   insertUser.run({
     id: 2,
-    email: "joshua@rivera.studio",
-    name: "Joshua Rivera",
+    email: "mcallisterjjj1@gmail.com",
+    name: "Joshua Mcallister",
     role: "admin",
     clientId: null,
     salt: joshuaSalt,
@@ -694,7 +694,7 @@ export function seedDatabase(db: Database.Database): void {
     {
       clientId: 1,
       projectId: 1,
-      actor: "Joshua Rivera",
+      actor: "Joshua Mcallister",
       kind: "milestone",
       body: "Moved “Billing sync (Stripe → ledger)” into build after the reconciliation call with Dana. Retry queue is the first piece.",
       createdAt: hoursAgo(0.4),
@@ -718,7 +718,7 @@ export function seedDatabase(db: Database.Database): void {
     {
       clientId: 1,
       projectId: 1,
-      actor: "Joshua Rivera",
+      actor: "Joshua Mcallister",
       kind: "deploy",
       body: "Deployed portal 1.14.0 to production: invoice PDF fixes, faster project queries, and a resend action for failed receipts.",
       createdAt: hoursAgo(20),
@@ -734,7 +734,7 @@ export function seedDatabase(db: Database.Database): void {
     {
       clientId: 1,
       projectId: 1,
-      actor: "Joshua Rivera",
+      actor: "Joshua Mcallister",
       kind: "note",
       body: "Billing sync: three reconciliation edge cases remain — partial refunds, multi-currency, and credit notes. Handling them this sprint.",
       createdAt: daysAgo(1.5),
@@ -758,7 +758,7 @@ export function seedDatabase(db: Database.Database): void {
     {
       clientId: 1,
       projectId: 1,
-      actor: "Joshua Rivera",
+      actor: "Joshua Mcallister",
       kind: "milestone",
       body: "Completed “Auth, roles & audit log” — 2 of 5 portal milestones done, 29% of contract value billed.",
       createdAt: daysAgo(6),
@@ -790,7 +790,7 @@ export function seedDatabase(db: Database.Database): void {
     {
       clientId: 1,
       projectId: 2,
-      actor: "Joshua Rivera",
+      actor: "Joshua Mcallister",
       kind: "note",
       body: "Classifier evaluation finished: 92% category agreement across 180 historical tickets, 86% priority agreement. Full report in the shared drive.",
       createdAt: daysAgo(16),

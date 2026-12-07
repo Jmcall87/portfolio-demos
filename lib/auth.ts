@@ -5,7 +5,7 @@ import type { SessionUser } from "./types";
 
 const COOKIE_NAME = "rs_session";
 const SESSION_SECRET =
-  process.env.SESSION_SECRET ?? "rivera-studio-demo-session-secret-do-not-use-in-production";
+  process.env.SESSION_SECRET ?? "mcallister-studio-demo-session-secret-do-not-use-in-production";
 const MAX_AGE_SECONDS = 60 * 60 * 12;
 
 interface SessionPayload extends SessionUser {

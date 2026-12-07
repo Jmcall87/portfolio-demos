@@ -71,7 +71,7 @@ export const SEED_TICKETS: SeedTicket[] = [
     draft:
       "Hi Dana,\n\nOf course. I've asked finance to reissue the September invoice as a PDF with PO ML-4482 in the reference field; you should have it by tomorrow morning. The amount and tax treatment stay exactly the same, so AP can match it against the existing record.\n\nIf their portal needs a specific filename format, send it over and we'll match that too.\n\nJoshua",
     aiState: "ready",
-    assignee: "Joshua Rivera",
+    assignee: "Joshua Mcallister",
     createdHoursAgo: 3,
     slaMinutes: 1440,
   },
@@ -179,7 +179,7 @@ export const SEED_TICKETS: SeedTicket[] = [
     draft:
       "Hi Priya,\n\nThanks for catching it, and sorry for the double charge. I can see both November payments and I'm having the duplicate refunded to the card ending 4471 today — duplicate charges are refunded in full once the processor confirms them.\n\nYou'll get a confirmation by email as soon as it's issued. If your finance lead needs a short letter explaining the correction, I can send one.\n\nJoshua",
     aiState: "ready",
-    assignee: "Joshua Rivera",
+    assignee: "Joshua Mcallister",
     createdHoursAgo: 0.35,
     slaMinutes: 60,
   },
@@ -250,7 +250,7 @@ export const SEED_TICKETS: SeedTicket[] = [
     draft:
       "Hi Tomás,\n\nYes — seats are prorated from the day they're added, so you'll see a partial charge on the next invoice rather than a full month. I've added three seats to the account and sent the confirmation to your finance contact.\n\nIf the new users need the ops role rather than standard access, tell me and I'll adjust permissions before they log in.\n\nJoshua",
     aiState: "ready",
-    assignee: "Joshua Rivera",
+    assignee: "Joshua Mcallister",
     createdHoursAgo: 48,
     slaMinutes: 2880,
     resolvedHoursAgo: 22,
@@ -280,7 +280,7 @@ export const SEED_TICKETS: SeedTicket[] = [
     draft:
       "Hi Dana,\n\nI've reproduced it: invoices with a mix of taxed and zero-rated lines export the tax total but drop the per-line breakdown, which is why Xero shows a mismatch. The fix is in review now.\n\nBefore I ship it, can you confirm whether your October export has already been reconciled? If it has, I'll send a corrected export for that month rather than asking you to redo it.\n\nJoshua",
     aiState: "ready",
-    assignee: "Joshua Rivera",
+    assignee: "Joshua Mcallister",
     createdHoursAgo: 30,
     slaMinutes: 240,
     thread: [
@@ -314,7 +314,7 @@ export const SEED_TICKETS: SeedTicket[] = [
     draft:
       "Hi Marcus,\n\nThe recording and the written summary are both in the shared folder now — I've sent you an invite separately. The summary covers the three integration decisions and the two open questions about driver status mapping.\n\nIf anyone else on your side needs access, send me their email and I'll add them.\n\nJoshua",
     aiState: "ready",
-    assignee: "Joshua Rivera",
+    assignee: "Joshua Mcallister",
     createdHoursAgo: 72,
     slaMinutes: 2880,
     resolvedHoursAgo: 50,

@@ -14,9 +14,9 @@ const ACCOUNTS = [
   },
   {
     label: "Studio admin",
-    email: "joshua@rivera.studio",
+    email: "mcallisterjjj1@gmail.com",
     password: "demo1234",
-    note: "Joshua Rivera · all clients",
+    note: "Joshua Mcallister · all clients",
   },
 ];
 
@@ -133,7 +133,7 @@ export function LoginForm() {
           </div>
           <div className="flex justify-between gap-4">
             <dt>Admin</dt>
-            <dd className="font-mono text-[10.5px] text-muted">joshua@rivera.studio</dd>
+            <dd className="font-mono text-[10.5px] text-muted">mcallisterjjj1@gmail.com</dd>
           </div>
           <div className="flex justify-between gap-4">
             <dt>Password</dt>

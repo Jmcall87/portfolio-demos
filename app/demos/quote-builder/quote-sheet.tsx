@@ -84,7 +84,7 @@ export function QuoteSheet({
           <p className="text-[8px] font-medium uppercase tracking-[0.16em] text-[#6d6455]">
             From
           </p>
-          <p className="mt-1.5 text-[11px] text-[#191712]">Joshua Rivera</p>
+          <p className="mt-1.5 text-[11px] text-[#191712]">Joshua Mcallister</p>
           <p className="text-[9.5px] text-[#5b5447]">Northline Electric</p>
           <p className="mt-1 text-[9.5px] text-[#5b5447]">1420 NE Alberta St</p>
           <p className="text-[9.5px] text-[#5b5447]">Portland, OR 97211</p>
@@ -189,8 +189,8 @@ export function QuoteSheet({
           <p className="text-[8px] font-medium uppercase tracking-[0.16em] text-[#6d6455]">
             Prepared by
           </p>
-          <p className="mt-1 font-display text-[15px] leading-none">Joshua Rivera</p>
-          <p className="mt-1 text-[9px] text-[#5b5447]">Rivera Studio for Northline Electric</p>
+          <p className="mt-1 font-display text-[15px] leading-none">Joshua Mcallister</p>
+          <p className="mt-1 text-[9px] text-[#5b5447]">Mcallister Studio for Northline Electric</p>
         </div>
         <p className="text-[8.5px] leading-relaxed text-[#6d6455] sm:text-right">
           Payment by bank transfer — details on the invoice.

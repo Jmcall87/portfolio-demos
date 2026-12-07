@@ -167,7 +167,7 @@ export function createPurchaseOrder(input: CreatePoInput): CreatePoResult {
       poId,
       supplierEmail,
       `Purchase order ${number}`,
-      `Hi ${supplier},\n\nPlease supply the items on ${number}. Delivery to Northline Electric, 2140 SE Division St, Portland OR. Total ${(total / 100).toFixed(2)} USD.\n\nThanks,\nJoshua Rivera`,
+      `Hi ${supplier},\n\nPlease supply the items on ${number}. Delivery to Northline Electric, 2140 SE Division St, Portland OR. Total ${(total / 100).toFixed(2)} USD.\n\nThanks,\nJoshua Mcallister`,
       now,
     );
 

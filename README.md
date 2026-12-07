@@ -1,4 +1,4 @@
-# Portfolio Demos — Joshua Rivera
+# Portfolio Demos — Joshua Mcallister
 
 Ten working product demos for AI integration, backend/API and internal-tool work, built as a
 freelance portfolio. Every demo has real SQLite state, real forms, server-side validation and a
@@ -70,7 +70,7 @@ buttons.
 | Role | Email | Password |
 | --- | --- | --- |
 | Client — Meridian Labs | `dana.whitfield@meridianlabs.example` | `demo1234` |
-| Studio admin — all clients | `joshua@rivera.studio` | `demo1234` |
+| Studio admin — all clients | `mcallisterjjj1@gmail.com` | `demo1234` |
 
 ---
 

@@ -3,7 +3,7 @@ import { GalleryGrid } from "@/components/gallery-grid";
 import { DEMOS } from "@/lib/demos";
 
 const HIRE_HREF =
-  "mailto:joshua@rivera.studio?subject=Project%20enquiry%20%E2%80%94%20AI%20%2F%20backend%20work";
+  "mailto:mcallisterjjj1@gmail.com?subject=Project%20enquiry%20%E2%80%94%20AI%20%2F%20backend%20work";
 
 const STATS = [
   { label: "Live demos", value: "10", note: "Working, seeded, clickable" },
@@ -34,7 +34,7 @@ export default function HomePage() {
         <div className="flex items-center gap-3">
           <span className="eyebrow">Portfolio · 2026</span>
           <span className="h-px w-10 bg-line" aria-hidden="true" />
-          <span className="text-[11px] text-faint">Joshua Rivera</span>
+          <span className="text-[11px] text-faint">Joshua Mcallister</span>
         </div>
 
         <h1

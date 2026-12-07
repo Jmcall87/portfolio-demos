@@ -27,7 +27,7 @@ export const SEED_DOCUMENTS: SeedDocument[] = [
       {
         heading: "1. Parties and engagement",
         content:
-          "This Master Services Agreement is entered into between Meridian Labs Inc., a Delaware corporation with offices at 240 Summer Street, Boston, MA (“Client”), and Rivera Studio LLC, an Oregon limited liability company (“Supplier”). Supplier will provide software design, engineering and support services as described in each signed Statement of Work. A Statement of Work takes precedence over this agreement for the specific deliverables it lists. Neither party may assign this agreement without written consent, except to a successor in a merger or sale of substantially all assets. Notices must be in writing and delivered to the registered contact for each party.",
+          "This Master Services Agreement is entered into between Meridian Labs Inc., a Delaware corporation with offices at 240 Summer Street, Boston, MA (“Client”), and Mcallister Studio LLC, an Oregon limited liability company (“Supplier”). Supplier will provide software design, engineering and support services as described in each signed Statement of Work. A Statement of Work takes precedence over this agreement for the specific deliverables it lists. Neither party may assign this agreement without written consent, except to a successor in a merger or sale of substantially all assets. Notices must be in writing and delivered to the registered contact for each party.",
       },
       {
         heading: "2. Term and renewal",

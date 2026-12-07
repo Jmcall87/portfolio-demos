@@ -6,7 +6,7 @@ import { Panel } from "@/components/ui/panel";
 import { DEMOS, getDemo } from "@/lib/demos";
 
 const HIRE_HREF =
-  "mailto:joshua@rivera.studio?subject=Project%20enquiry%20%E2%80%94%20AI%20%2F%20backend%20work";
+  "mailto:mcallisterjjj1@gmail.com?subject=Project%20enquiry%20%E2%80%94%20AI%20%2F%20backend%20work";
 
 export function generateStaticParams() {
   return DEMOS.filter((demo) => !demo.built).map((demo) => ({ slug: demo.slug }));

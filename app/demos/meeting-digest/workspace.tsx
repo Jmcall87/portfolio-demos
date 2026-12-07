@@ -9,16 +9,16 @@ import type { DigestDraft } from "@/lib/types";
 import { saveMeetingDigestAction } from "./actions";
 
 const SAMPLE_TRANSCRIPT = `Dana Whitfield: Thanks for joining. I want to close out the billing sync plan and the AP handover before Friday.
-Joshua Rivera: The retry queue is in staging. The reconciliation report still produces duplicate rows on partial refunds, so I would not call it done.
+Joshua Mcallister: The retry queue is in staging. The reconciliation report still produces duplicate rows on partial refunds, so I would not call it done.
 Dana Whitfield: We agreed to move the billing sync milestone to 16 January instead of trying to force it into December.
-Joshua Rivera: That works. I will confirm the revised milestone dates in the portal today.
+Joshua Mcallister: That works. I will confirm the revised milestone dates in the portal today.
 Dana Whitfield: I will send the AP reconciliation spreadsheet by Friday so you can test against real refunds.
 Dana Whitfield: The Stripe sandbox is still rate-limited, which is a risk to a full end-to-end run before cutover.
-Joshua Rivera: We can run the end-to-end test against the mock ledger instead, because it exercises the same retry path.
+Joshua Mcallister: We can run the end-to-end test against the mock ledger instead, because it exercises the same retry path.
 Dana Whitfield: Good. Action: Priya to update the AP runbook with the new refund process by end of next week.
-Joshua Rivera: I will add the duplicate-row check to the release checklist.
+Joshua Mcallister: I will add the duplicate-row check to the release checklist.
 Dana Whitfield: One more decision — we are going with monthly reconciliation reports rather than weekly, since AP closes monthly.
-Joshua Rivera: Understood. I will keep the weekly job in staging for testing.`;
+Joshua Mcallister: Understood. I will keep the weekly job in staging for testing.`;
 
 function today(): string {
   return new Date().toISOString().slice(0, 10);
@@ -214,7 +214,7 @@ export function MeetingWorkspace() {
               className="input min-h-[220px] resize-y font-mono text-[11px] leading-relaxed"
               value={transcript}
               onChange={(event) => updateTranscript(event.target.value)}
-              placeholder={"Dana Whitfield: Thanks for joining…\nJoshua Rivera: The retry queue is in staging…"}
+              placeholder={"Dana Whitfield: Thanks for joining…\nJoshua Mcallister: The retry queue is in staging…"}
               maxLength={60_000}
             />
           </div>

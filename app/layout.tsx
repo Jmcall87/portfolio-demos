@@ -17,8 +17,8 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   title: {
-    default: "Joshua Rivera — AI, backend & internal tools",
-    template: "%s · Joshua Rivera",
+    default: "Joshua Mcallister — AI, backend & internal tools",
+    template: "%s · Joshua Mcallister",
   },
   description:
     "Ten working demos of AI integration, backend/API and internal-tool work: client portal, cited document Q&A, AI triage and a trades quote builder.",

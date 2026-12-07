@@ -8,7 +8,7 @@ import { DEMOS, TRACKS } from "@/lib/demos";
 import { DemoIcon } from "./demo-icon";
 
 const HIRE_HREF =
-  "mailto:joshua@rivera.studio?subject=Project%20enquiry%20%E2%80%94%20AI%20%2F%20backend%20work";
+  "mailto:mcallisterjjj1@gmail.com?subject=Project%20enquiry%20%E2%80%94%20AI%20%2F%20backend%20work";
 
 function Brand({ onNavigate }: { onNavigate?: () => void }) {
   return (
@@ -16,14 +16,14 @@ function Brand({ onNavigate }: { onNavigate?: () => void }) {
       href="/"
       onClick={onNavigate}
       className="group flex items-center gap-3"
-      aria-label="Joshua Rivera — portfolio home"
+      aria-label="Joshua Mcallister — portfolio home"
     >
       <span className="flex size-9 shrink-0 items-center justify-center border border-line-strong font-display text-[15px] leading-none text-ink transition-colors group-hover:border-accent group-hover:text-accent">
         JR
       </span>
       <span className="min-w-0">
         <span className="block truncate font-display text-[17px] leading-tight tracking-tight">
-          Joshua Rivera
+          Joshua Mcallister
         </span>
         <span className="eyebrow mt-1 block">AI · Backend · Ops</span>
       </span>
@@ -183,13 +183,13 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         <footer className="no-print border-t border-line px-5 py-9 sm:px-8 lg:px-12">
           <div className="mx-auto flex max-w-[1200px] flex-col gap-7 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="font-display text-xl tracking-tight">Rivera Studio</p>
+              <p className="font-display text-xl tracking-tight">Mcallister Studio</p>
               <p className="mt-1.5 max-w-md text-[13px] leading-relaxed text-muted">
                 AI integration, backend systems and internal tools for teams that have outgrown
                 spreadsheets. Portland, OR — working remotely.
               </p>
               <p className="mt-3 text-[11px] text-faint">
-                © 2026 Joshua Rivera. Every demo runs on seeded data; reset it with{" "}
+                © 2026 Joshua Mcallister. Every demo runs on seeded data; reset it with{" "}
                 <code className="font-mono text-[10.5px] text-muted">npm run db:reset</code>.
               </p>
             </div>
